@@ -6,9 +6,9 @@ GreenWix ([Web](https://account.greenwix.fun) и [VK Mini Apps](https://vk.com/a
 
 ## Термины
 
-**Контроллер** - класс, который содержит методы, относящиеся к одному направлению (например есть AuthController и в нем методы, связанные с авторизацией).
+**Controller (Контроллер)** - класс, который содержит методы, относящиеся к одному направлению (например есть AuthController и в нем методы, связанные с авторизацией).
 
-**Supported types (поддерживаемые типы)** - типы данных, которые можно использовать в качестве аргумента метода контроллера (например [UserToken](https://github.com/GreenWix/prismaFrameExample/blob/master/src/user/UserToken.php)).
+**Supported types (Поддерживаемые типы)** - типы данных, которые можно использовать в качестве аргумента метода контроллера (например [UserToken](https://github.com/GreenWix/prismaFrameExample/blob/master/src/user/UserToken.php)).
 
 ## Этапы создания своего API
 1. Определяем нужные поддерживаемые типы
