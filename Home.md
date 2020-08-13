@@ -1,5 +1,3 @@
-# prismaFrame
-
 ## Зачем?
 Для [Личного Кабинета GreenWix](https://account.greenwix.fun) необходимо было реализовать API. Для этого я создал фреймворк prismaFrame. Изначально он был с закрытым исходным кодом и работал под apache. Спустя некоторое время, когда размышлял о способах оптимизации API, я узнал о [roadrunner](https://github.com/spiral/roadrunner), благодаря которому PHP не сбрасывает с каждым запросом свое состояние. Я переписал [prismaFrame](https://github.com/GreenWix/prismaFrame) и решил выложить его в открытый доступ. 
 
