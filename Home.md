@@ -8,7 +8,7 @@ GreenWix ([Web](https://account.greenwix.fun) и [VK Mini Apps](https://vk.com/a
 
 **Controller (Контроллер)** - класс, который содержит методы, относящиеся к одному направлению (например есть AuthController и в нем методы, связанные с авторизацией).
 
-**Supported types (Поддерживаемые типы)** - типы данных, которые можно использовать в качестве аргумента метода контроллера (например [UserToken](https://github.com/GreenWix/prismaFrameExample/blob/master/src/user/UserToken.php)).
+**Types (Типы)** - типы данных, которые можно использовать в качестве аргумента метода контроллера (например [UserToken](https://github.com/GreenWix/prismaFrameExample/blob/master/src/user/UserToken.php)).
 
 ## Этапы создания своего API на базе prismaFrame 📅
 1. [Определяем нужные поддерживаемые типы](https://github.com/GreenWix/prismaFrame/wiki/1.-%D0%9E%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D1%8F%D0%B5%D0%BC-%D0%BD%D1%83%D0%B6%D0%BD%D1%8B%D0%B5-%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D1%82%D0%B8%D0%BF%D1%8B)
